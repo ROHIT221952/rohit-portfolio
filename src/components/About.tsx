@@ -91,11 +91,11 @@ export const About: React.FC = () => {
               <ul className="space-y-2.5 text-xs sm:text-sm text-text-secondary mb-6 leading-relaxed">
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-primary-cyan shrink-0 mt-0.5" />
-                  <span><strong>MERN Stack Architecture:</strong> Robust apps built with MongoDB, Express.js, React.js, and Node.js.</span>
+                  <span><strong>Currently @ Techugo:</strong> Software Developer Trainee (since Oct 2026), shipping production features in an agile engineering team.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-primary-cyan shrink-0 mt-0.5" />
-                  <span><strong>Modern Frameworks:</strong> React.js, Next.js, and Redux Toolkit for structured global state.</span>
+                  <span><strong>MERN Stack Architecture:</strong> Robust apps built with MongoDB, Express.js, React.js, Node.js, Next.js, and Redux Toolkit.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-primary-cyan shrink-0 mt-0.5" />
@@ -137,7 +137,7 @@ export const About: React.FC = () => {
                 </div>
                 <div>
                   <span className="text-[10px] font-mono uppercase tracking-widest text-primary-violet block">
-                    Digital Visibility &amp; Growth
+                    Prior Experience · True Technologies
                   </span>
                   <h3 className="font-heading font-extrabold text-lg sm:text-xl text-white group-hover:text-primary-violet transition-colors">
                     DIGITAL MARKETING &amp; SEO

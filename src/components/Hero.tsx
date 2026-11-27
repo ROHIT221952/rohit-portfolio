@@ -12,7 +12,8 @@ import {
   Eye,
   ChevronDown,
   Layers,
-  TrendingUp
+  TrendingUp,
+  Briefcase
 } from 'lucide-react';
 import { GithubIcon, LinkedInIcon, WordPressIcon } from './BrandIcons';
 import { PERSONAL_INFO } from '../data/portfolioData';
@@ -83,7 +84,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-primary-blue/15 border border-primary-blue/40 text-primary-cyan font-heading font-bold text-xs sm:text-sm md:text-base tracking-wide shadow-[0_0_15px_rgba(56,119,255,0.25)] mb-2"
             >
               <Code2 className="w-4 h-4 text-primary-cyan shrink-0" />
-              <span>MERN Stack Foundations | Full Stack Developer</span>
+              <span>{PERSONAL_INFO.primaryRole}</span>
             </motion.div>
 
             {/* SECONDARY ROLE LINE (UNDERNEATH) */}
@@ -94,7 +95,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-primary-violet/10 border border-primary-violet/30 text-primary-violet font-mono text-[11px] sm:text-xs md:text-sm font-semibold tracking-wide mb-4"
             >
               <Sparkles className="w-3.5 h-3.5 text-primary-violet shrink-0" />
-              <span>Digital Marketing &amp; SEO Executive | WordPress Website Management</span>
+              <span>{PERSONAL_INFO.secondaryRole}</span>
             </motion.div>
 
             {/* Hero Description */}
@@ -104,7 +105,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               transition={{ delay: 0.55, duration: 0.7 }}
               className="text-text-secondary text-xs sm:text-sm md:text-base leading-relaxed max-w-xl mb-5"
             >
-              I build responsive web applications, solve real-world problems, and create performance-focused digital experiences using modern web technologies. I also work with WordPress, SEO, analytics, and digital marketing to improve website visibility and user experience.
+              {PERSONAL_INFO.heroBio}
             </motion.p>
 
             {/* Action Buttons */}
@@ -210,7 +211,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
             </motion.div>
           </motion.div>
 
-          {/* Right Hero Column: Authentic Profile Photo & EXACT "AVAILABLE FOR" Card */}
+          {/* Right Hero Column: Authentic Profile Photo & "CURRENTLY WORKING AT" Card */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -356,7 +357,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
               </motion.div>
             </div>
 
-            {/* EXACT REQUIRED "AVAILABLE FOR" CARD (Compact & Seamlessly Connected Flush Below Image) */}
+            {/* "CURRENTLY WORKING AT" CARD (Compact & Seamlessly Connected Flush Below Image) */}
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
@@ -365,31 +366,31 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
             >
               <div className="flex items-center justify-between mb-1.5 pb-1 border-b border-border-subtle/70">
                 <span className="text-[9.5px] font-mono font-bold uppercase tracking-wider text-primary-cyan">
-                  AVAILABLE FOR
+                  CURRENTLY WORKING AT
                 </span>
                 <span className="flex items-center gap-1 text-[8.5px] font-mono text-emerald-400 font-semibold bg-emerald-500/10 px-1.5 py-0.5 rounded-full border border-emerald-500/30">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                  Immediate
+                  Since Oct 2026
                 </span>
               </div>
 
               <div className="space-y-1">
-                {/* 1. Full Stack Development */}
-                <div className="flex items-center gap-2 px-2 py-0.5 rounded-md bg-surface border border-border-subtle text-text-main font-medium text-[10.5px]">
-                  <Check className="w-2.5 h-2.5 text-primary-cyan shrink-0" strokeWidth={2.4} />
-                  <span>Full Stack Development</span>
+                {/* 1. Current Company & Role */}
+                <div className="flex items-center gap-2 px-2 py-0.5 rounded-md bg-primary-blue/10 border border-primary-blue/40 text-white font-semibold text-[10.5px]">
+                  <Briefcase className="w-2.5 h-2.5 text-primary-cyan shrink-0" strokeWidth={2.4} />
+                  <span>{PERSONAL_INFO.currentCompany} · {PERSONAL_INFO.currentRole}</span>
                 </div>
 
-                {/* 2. WordPress - SEO */}
+                {/* 2. Full Stack Development */}
                 <div className="flex items-center gap-2 px-2 py-0.5 rounded-md bg-surface border border-border-subtle text-text-main font-medium text-[10.5px]">
                   <Check className="w-2.5 h-2.5 text-primary-violet shrink-0" strokeWidth={2.4} />
-                  <span>WordPress - SEO</span>
+                  <span>MERN Stack · Full Stack Development</span>
                 </div>
 
-                {/* 3. Digital Marketing */}
+                {/* 3. Open to collaborations */}
                 <div className="flex items-center gap-2 px-2 py-0.5 rounded-md bg-surface border border-border-subtle text-text-main font-medium text-[10.5px]">
                   <Check className="w-2.5 h-2.5 text-text-muted shrink-0" strokeWidth={2.4} />
-                  <span>Digital Marketing</span>
+                  <span>Open to Networking &amp; Collaborations</span>
                 </div>
               </div>
             </motion.div>

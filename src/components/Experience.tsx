@@ -41,7 +41,7 @@ export const Experience: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-text-secondary text-xs sm:text-sm max-w-2xl"
           >
-            A chronological timeline of intensive full-stack software development training, independent engineering projects, and professional CMS/SEO execution.
+            A chronological timeline of my professional software development role at Techugo, intensive full-stack training, independent engineering projects, and prior CMS/SEO experience.
           </motion.p>
         </div>
 

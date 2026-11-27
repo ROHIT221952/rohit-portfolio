@@ -45,7 +45,7 @@ Q
 q
 1 0 0 1 37.1811 771 cm
 q
-BT 1 0 0 1 0 2.5 Tm 23.47944 0 Td 12.8 TL /F2 10.3 Tf .090196 .411765 .878431 rg (Digital Marketing & SEO Executive | WordPress Website Management | MERN Stack Foundations) Tj T* -23.47944 0 Td ET
+BT 1 0 0 1 0 2.5 Tm 23.47944 0 Td 12.8 TL /F2 10.3 Tf .090196 .411765 .878431 rg (Software Developer Trainee at Techugo | MERN Stack Full Stack Developer | WordPress & SEO) Tj T* -23.47944 0 Td ET
 Q
 Q
 q
@@ -79,7 +79,7 @@ q
 1 0 0 1 37.1811 692 cm
 q
 .066667 .094118 .152941 rg
-BT 1 0 0 1 0 36.35 Tm /F1 8.85 Tf 11.3 TL (Digital Marketing and SEO-focused WordPress professional with hands-on experience building and managing responsive websites,) Tj T* (planning keyword-aligned content structures, and improving on-page and technical SEO. Skilled in WordPress, Astra, Elementor,) Tj T* (custom CSS, internal linking, website performance optimization, Google Analytics, and Google Search Console, with full-stack) Tj T* (development training that supports better collaboration across content, design, and web teams.) Tj T* ET
+BT 1 0 0 1 0 36.35 Tm /F1 8.85 Tf 11.3 TL (Software Developer Trainee at Techugo since October 2026, contributing to production web products within an agile team.) Tj T* (Trained in the MERN stack with hands-on experience building responsive React interfaces, secure REST APIs with JWT auth,) Tj T* (and MongoDB data models. Prior professional background in WordPress development, technical SEO, website performance,) Tj T* (and analytics with Google Analytics and Search Console, bringing a product- and user-focused approach to engineering.) Tj T* ET
 Q
 Q
 q
@@ -218,28 +218,28 @@ Q
 q
 1 0 0 1 37.1811 583.5 cm
 q
-BT 1 0 0 1 0 2.05 Tm 11.1 TL /F2 9.05 Tf .066667 .094118 .152941 rg (WordPress Developer & SEO Executive | True Technologies | April 2026 - Present) Tj T* ET
+BT 1 0 0 1 0 2.05 Tm 11.1 TL /F2 9.05 Tf .066667 .094118 .152941 rg (Software Developer Trainee | Techugo | Noida, India | October 2026 - Present) Tj T* ET
 Q
 Q
 q
 1 0 0 1 37.1811 559.5 cm
 q
 .066667 .094118 .152941 rg
-BT 1 0 0 1 8 13.5 Tm /F1 8.5 Tf 11 TL -6 0 Td (- Build and manage a WordPress website with 92 published blog posts using Astra, Elementor, and custom CSS, including responsive) Tj T* 6 0 Td (layouts, mega menus, custom headers/footers, and editable CMS sections.) Tj T* ET
+BT 1 0 0 1 8 13.5 Tm /F1 8.5 Tf 11 TL -6 0 Td (- Joined Techugo on 21 October 2026; contributing to client-facing web and app products within a structured product engineering) Tj T* 6 0 Td (team, building responsive UI components and integrating RESTful APIs with the MERN stack.) Tj T* ET
 Q
 Q
 q
 1 0 0 1 37.1811 534.7 cm
 q
 .066667 .094118 .152941 rg
-BT 1 0 0 1 8 13.5 Tm /F1 8.5 Tf 11 TL -6 0 Td (- Support SEO execution through keyword research, content structure, metadata-friendly page layouts, internal linking, technical checks,) Tj T* 6 0 Td (and performance optimization.) Tj T* ET
+BT 1 0 0 1 8 13.5 Tm /F1 8.5 Tf 11 TL -6 0 Td (- Follow an agile, sprint-based workflow with Git branching, pull requests, and code reviews alongside senior developers, QA, and) Tj T* 6 0 Td (designers, adhering to team coding standards and reusable component patterns.) Tj T* ET
 Q
 Q
 q
 1 0 0 1 37.1811 509.9 cm
 q
 .066667 .094118 .152941 rg
-BT 1 0 0 1 8 13.5 Tm /F1 8.5 Tf 11 TL -6 0 Td (- Use Google Analytics and Google Search Console to review website visibility, indexing signals, and user engagement data for ongoing) Tj T* 6 0 Td (website improvements.) Tj T* ET
+BT 1 0 0 1 0 13.5 Tm /F2 9.05 Tf 11 TL (WordPress Developer & SEO Executive | True Technologies | April 2026 - October 2026) Tj T* /F1 8.5 Tf 2 0 Td (- Managed WordPress sites with Astra, Elementor, and custom CSS; executed on-page and technical SEO, GA4 and Search Console tracking.) Tj T* ET
 Q
 Q
 q
@@ -547,7 +547,7 @@ objects[10] = `<<
 
 objects[11] = `<<
 /Author (Rohit Kumar) /CreationDate (D:20261005153000+05'00') /Creator (ReportLab PDF Library - \\(opensource\\)) /Keywords () /ModDate (D:20261005153000+05'00') /Producer (ReportLab PDF Library - \\(opensource\\)) 
-  /Subject (Full Stack Developer & SEO Resume) /Title (Rohit Kumar - Full Stack Developer Resume) /Trapped /False
+  /Subject (Software Developer Trainee at Techugo - Full Stack Developer Resume) /Title (Rohit Kumar - Software Developer Resume) /Trapped /False
 >>`;
 
 objects[12] = `<<

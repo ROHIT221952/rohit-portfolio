@@ -550,9 +550,9 @@ export const PortfolioMockup: React.FC = () => {
                   </div>
                   <div>
                     <h4 className="text-xs sm:text-sm font-heading font-bold text-white leading-tight">
-                      Full-Stack Dev &amp; SEO Executive
+                      Software Developer @ Techugo
                     </h4>
-                    <span className="text-[9px] font-mono text-text-secondary">Available for immediate hiring</span>
+                    <span className="text-[9px] font-mono text-text-secondary">Full-Stack Developer · MERN</span>
                   </div>
                 </div>
 

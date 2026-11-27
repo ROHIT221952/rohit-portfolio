@@ -172,12 +172,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
               <LinkedInIcon className="w-4 h-4" />
             </a>
 
-            {/* Hire Me CTA */}
+            {/* Let's Connect CTA */}
             <a
               href="#contact"
               className="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-white bg-gradient-to-r from-primary-blue to-primary-violet hover:from-primary-cyan hover:to-primary-blue rounded-full shadow-[0_0_15px_rgba(56,119,255,0.35)] hover:shadow-[0_0_20px_rgba(37,217,255,0.5)] transition-all duration-300 transform hover:-translate-y-0.5"
             >
-              <span>Hire Me</span>
+              <span>Let's Connect</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
 
@@ -231,7 +231,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
                   onClick={() => setMobileMenuOpen(false)}
                   className="w-full text-center py-3 text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r from-primary-blue to-primary-violet rounded-xl shadow-lg"
                 >
-                  Hire Rohit
+                  Connect with Rohit
                 </a>
 
                 {onOpenResume && (

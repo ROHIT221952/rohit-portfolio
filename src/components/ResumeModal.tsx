@@ -42,7 +42,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                   Rohit Kumar — Curriculum Vitae
                 </h3>
                 <p className="text-[11px] font-mono text-text-secondary">
-                  MERN Stack Foundations | Full Stack Developer
+                  {PERSONAL_INFO.title}
                 </p>
               </div>
             </div>
@@ -89,7 +89,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
           {/* Footer Bar */}
           <div className="px-5 py-3 bg-[#050A14] border-t border-border-subtle flex items-center justify-between text-xs font-mono text-text-secondary">
             <span>Contact: {PERSONAL_INFO.email}</span>
-            <span className="text-primary-cyan">Available for immediate hiring</span>
+            <span className="text-primary-cyan">Software Developer Trainee @ Techugo</span>
           </div>
         </motion.div>
       </div>

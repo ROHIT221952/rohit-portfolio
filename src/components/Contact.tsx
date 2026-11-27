@@ -22,10 +22,10 @@ import { NetworkSphere } from './NetworkSphere';
 const INTERESTED_IN_OPTIONS = [
   "Full Stack Development",
   "Frontend Development",
+  "Networking & Collaboration",
+  "Tech Discussion / Mentorship",
   "Python Development",
-  "WordPress Development",
-  "SEO",
-  "Digital Marketing",
+  "WordPress & SEO",
   "Other"
 ];
 
@@ -184,7 +184,7 @@ export const Contact: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-text-secondary text-xs sm:text-sm md:text-base max-w-2xl leading-relaxed"
           >
-            Rohit is open to opportunities in <strong>Full Stack Development</strong>, <strong>Frontend Development</strong>, and <strong>Python Development</strong>, alongside high-impact <strong>Digital Marketing</strong>, <strong>WordPress</strong>, and <strong>SEO</strong> strategies.
+            Rohit is currently a <strong>Software Developer Trainee at Techugo</strong>. He is always happy to connect for <strong>networking</strong>, <strong>tech discussions</strong>, <strong>open-source</strong>, and <strong>Full Stack / Frontend</strong> collaborations.
           </motion.p>
         </div>
 

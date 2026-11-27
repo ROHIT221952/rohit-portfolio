@@ -2,13 +2,15 @@ import { Project, ExperienceItem, EducationItem, CertificationItem, SkillItem, S
 
 export const PERSONAL_INFO = {
   name: "Rohit Kumar",
-  title: "MERN Stack Foundations | Full Stack Developer",
-  shortTitle: "Full-Stack Dev · WordPress · SEO",
-  primaryRole: "MERN Stack Foundations | Full Stack Developer",
-  secondaryRole: "Digital Marketing & SEO Executive | WordPress Website Management",
-  heroBio: "I build responsive web applications, solve real-world problems, and create performance-focused digital experiences using modern web technologies. I also work with WordPress, SEO, analytics, and digital marketing to improve website visibility and user experience.",
+  title: "Software Developer Trainee @ Techugo | Full Stack Developer",
+  shortTitle: "Software Developer · MERN · Full-Stack",
+  primaryRole: "Software Developer Trainee @ Techugo",
+  secondaryRole: "MERN Stack | Full Stack Developer | WordPress & SEO Background",
+  heroBio: "Software Developer Trainee at Techugo, building production-grade web applications in a professional engineering team. I work across the MERN stack to ship responsive, secure, and performance-focused products, backed by a hands-on background in WordPress, technical SEO, and analytics.",
   aboutHeadline: "PROFESSIONAL SUMMARY",
-  availability: "Available for Immediate Hiring",
+  availability: "Currently @ Techugo · Open to Collaborations",
+  currentCompany: "Techugo",
+  currentRole: "Software Developer Trainee",
   location: "Kanpur, India",
   email: "rohitkumar10eng@gmail.com",
   phone: "+91 7392030573",
@@ -18,17 +20,17 @@ export const PERSONAL_INFO = {
   githubUsername: "rohit221952",
   linkedin: "https://www.linkedin.com/in/rohitkumar88966/",
   vpnSite: "https://vpnexpertguide.com",
-  resumePath: "./rohit_kumar_resume.pdf?v=20261009",
+  resumePath: "./rohit_kumar_resume.pdf?v=20261127",
   profileImage: "./assets/rohit-kumar.jpg"
 };
 
 export const QUICK_CONTACT_SUBJECTS = [
+  "🤝 Networking & Collaboration",
   "💼 Full Stack Development",
   "⚡ Frontend Development",
   "🐍 Python Development",
   "🚀 WordPress Development",
-  "📈 SEO & Organic Growth",
-  "🎯 Digital Marketing"
+  "📈 SEO & Organic Growth"
 ];
 
 export const MARQUEE_TECH = [
@@ -211,18 +213,34 @@ export const PROJECTS: Project[] = [
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
+    id: "techugo",
+    role: "Software Developer Trainee",
+    company: "Techugo",
+    location: "Noida, India",
+    period: "October 2026 – Present",
+    badge: "Current Role",
+    isCurrent: true,
+    description: "Software development in a professional product engineering team: React.js, Node.js, Express.js, MongoDB, REST APIs, Git workflows, code reviews, agile delivery.",
+    points: [
+      "Joined Techugo on 21 October 2026 as a Software Developer Trainee, contributing to client-facing web and app products within a structured engineering team.",
+      "Building and integrating responsive UI components and RESTful APIs using the MERN stack, following team coding standards and reusable component patterns.",
+      "Working in an agile workflow with Git branching, pull requests, code reviews, and sprint-based delivery alongside senior developers, QA, and designers."
+    ],
+    tags: ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs", "Git & GitHub", "Code Reviews", "Agile / Scrum"]
+  },
+  {
     id: "true-tech",
     role: "WordPress Developer & SEO Executive",
     company: "True Technologies",
     location: "Kanpur / Remote",
-    period: "April 2026 – Present",
-    badge: "Active Professional Role",
-    isCurrent: true,
+    period: "April 2026 – October 2026",
+    badge: "Professional Role",
+    isCurrent: false,
     description: "WordPress website management, Astra, Elementor, custom CSS, responsive layouts, SEO, internal linking, website performance, Google Analytics, Google Search Console.",
     points: [
-      "Manage and maintain WordPress websites using the Astra theme, Elementor, and custom CSS with fully responsive layouts.",
-      "Execute on-page and technical SEO: keyword research, internal linking, content hierarchy, and website performance optimization.",
-      "Monitor site telemetry, indexation, and user traffic flows via Google Analytics 4 and Google Search Console."
+      "Managed and maintained WordPress websites using the Astra theme, Elementor, and custom CSS with fully responsive layouts.",
+      "Executed on-page and technical SEO: keyword research, internal linking, content hierarchy, and website performance optimization.",
+      "Monitored site telemetry, indexation, and user traffic flows via Google Analytics 4 and Google Search Console."
     ],
     tags: ["WordPress", "Astra", "Elementor", "Custom CSS", "Technical SEO", "Internal Linking", "Google Analytics", "Google Search Console"]
   },

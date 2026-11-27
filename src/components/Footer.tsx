@@ -41,7 +41,7 @@ export const Footer: React.FC<FooterProps> = () => {
                 {PERSONAL_INFO.name}
               </h3>
               <p className="text-xs font-mono text-primary-cyan">
-                MERN Stack Foundations | Full Stack Developer
+                {PERSONAL_INFO.title}
               </p>
             </div>
           </div>
@@ -102,10 +102,10 @@ export const Footer: React.FC<FooterProps> = () => {
         <div className="mt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-text-muted text-center sm:text-left">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span>© {currentYear} {PERSONAL_INFO.name} • Available for Full-Time Roles</span>
+            <span>© {currentYear} {PERSONAL_INFO.name} • Software Developer Trainee @ Techugo</span>
           </div>
           <div className="text-[11px] text-primary-cyan/80">
-            MERN Stack Foundations • Full Stack Development • WordPress &amp; SEO
+            Software Development • MERN Stack • Full Stack Development
           </div>
         </div>
 
